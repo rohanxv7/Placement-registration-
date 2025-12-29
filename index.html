@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Placement Registration</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <h1>Student Placement Registration Form</h1>
+    <p>Fill out this form to register for campus placement opportunities.</p>
+    <p><strong>All fields marked with * are required.</strong></p>
+   
+    <form action="#" method="POST" enctype="multipart/form-data">
+        <!-- Personal Information -->
+        <fieldset>
+            <legend><strong>Personal Information</strong></legend>
+           
+            <table width="100%">
+                <tr>
+                    <td width="50%">
+                        <label for="full_name"><strong>Full Name *</strong></label><br>
+                        <input type="text" id="full_name" name="full_name" required size="40">
+                    </td>
+                    <td width="50%">
+                        <label for="student_id"><strong>Student ID *</strong></label><br>
+                        <input type="text" id="student_id" name="student_id" required size="40">
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2">&nbsp;</td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="email"><strong>Email Address *</strong></label><br>
+                        <input type="email" id="email" name="email" required size="40">
+                    </td>
+                    <td>
+                        <label for="phone"><strong>Phone Number *</strong></label><br>
+                        <input type="tel" id="phone" name="phone" required size="40">
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2">&nbsp;</td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="dob"><strong>Date of Birth *</strong></label><br>
+                        <input type="date" id="dob" name="dob" required>
+                    </td>
+                    <td>
+                        <label><strong>Gender *</strong></label><br>
+                        <input type="radio" id="male" name="gender" value="male" required>
+                        <label for="male">Male</label>
+                        <input type="radio" id="female" name="gender" value="female">
+                        <label for="female">Female</label>
+                        <input type="radio" id="other" name="gender" value="other">
+                        <label for="other">Other</label>
+                    </td>
+                </tr>
+            </table>
+           
+            <br>
+            <label for="address"><strong>Address *</strong></label><br>
+            <textarea id="address" name="address" rows="4" cols="80" required placeholder="Enter your complete address"></textarea>
+        </fieldset>
+       
+        <br><br>
+       
+        <!-- Academic Details -->
+        <fieldset>
+            <legend><strong>Academic Details</strong></legend>
+           
+            <table width="100%">
+                <tr>
+                    <td width="50%">
+                        <label for="department"><strong>Department *</strong></label><br>
+                        <select id="department" name="department" required>
+                            <option value="">Select Department</option>
+                            <option value="Computer Science">Computer Science</option>
+                            <option value="Electrical Engineering">Electrical Engineering</option>
+                            <option value="Mechanical Engineering">Mechanical Engineering</option>
+                            <option value="Civil Engineering">Civil Engineering</option>
+                            <option value="Business Administration">Business Administration</option>
+                            <option value="Arts & Humanities">Arts & Humanities</option>
+                        </select>
+                    </td>
+                    <td width="50%">
+                        <label for="year"><strong>Year of Study *</strong></label><br>
+                        <select id="year" name="year" required>
+                            <option value="">Select Year</option>
+                            <option value="First Year">First Year</option>
+                            <option value="Second Year">Second Year</option>
+                            <option value="Third Year">Third Year</option>
+                            <option value="Fourth Year">Fourth Year</option>
+                            <option value="Fifth Year">Fifth Year</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2">&nbsp;</td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="cgpa"><strong>CGPA *</strong></label><br>
+                        <input type="number" id="cgpa" name="cgpa" min="0" max="10" step="0.01" required placeholder="e.g., 8.5">
+                    </td>
+                    <td>
+                        <label for="graduation"><strong>Expected Graduation *</strong></label><br>
+                        <input type="month" id="graduation" name="graduation" required>
+                    </td>
+                </tr>
+            </table>
+           
+            <br>
+            <label><strong>Do you have any active backlogs? *</strong></label><br>
+            <input type="radio" id="backlog_no" name="backlog" value="no" required>
+            <label for="backlog_no">No</label>
+            <input type="radio" id="backlog_yes" name="backlog" value="yes">
+            <label for="backlog_yes">Yes</label>
+           
+            <div id="backlog_details" style="margin-top: 10px;">
+                <label for="backlog_count"><strong>Number of Backlogs</strong></label><br>
+                <input type="number" id="backlog_count" name="backlog_count" min="1">
+            </div>
+        </fieldset>
+       
+        <br><br>
+       
+        <!-- Skills & Preferences -->
+        <fieldset>
+            <legend><strong>Technical Skills *</strong></legend>
+           
+            <table width="100%">
+                <tr>
+                    <td width="50%">
+                        <input type="checkbox" id="javascript" name="skills[]" value="JavaScript">
+                        <label for="javascript">JavaScript</label><br>
+                       
+                        <input type="checkbox" id="python" name="skills[]" value="Python">
+                        <label for="python">Python</label><br>
+                       
+                        <input type="checkbox" id="java" name="skills[]" value="Java">
+                        <label for="java">Java</label><br>
+                       
+                        <input type="checkbox" id="react" name="skills[]" value="React">
+                        <label for="react">React</label>
+                    </td>
+                    <td width="50%">
+                        <input type="checkbox" id="nodejs" name="skills[]" value="Node.js">
+                        <label for="nodejs">Node.js</label><br>
+                       
+                        <input type="checkbox" id="sql" name="skills[]" value="SQL">
+                        <label for="sql">SQL</label><br>
+                       
+                        <input type="checkbox" id="aws" name="skills[]" value="AWS">
+                        <label for="aws">AWS</label><br>
+                       
+                        <input type="checkbox" id="uiux" name="skills[]" value="UI/UX">
+                        <label for="uiux">UI/UX Design</label>
+                    </td>
+                </tr>
+            </table>
+           
+            <br>
+            <legend><strong>Job Preferences *</strong></legend>
+           
+            <table width="100%">
+                <tr>
+                    <td width="50%">
+                        <input type="checkbox" id="full_time" name="preferences[]" value="Full-time">
+                        <label for="full_time">Full-time Employment</label><br>
+                       
+                        <input type="checkbox" id="internship" name="preferences[]" value="Internship">
+                        <label for="internship">Internship</label>
+                    </td>
+                    <td width="50%">
+                        <input type="checkbox" id="remote" name="preferences[]" value="Remote">
+                        <label for="remote">Remote Work</label><br>
+                       
+                        <input type="checkbox" id="hybrid" name="preferences[]" value="Hybrid">
+                        <label for="hybrid">Hybrid Work</label>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+       
+        <br><br>
+       
+        <!-- Resume Upload -->
+        <fieldset>
+            <legend><strong>Resume Upload *</strong></legend>
+           
+            <label for="resume"><strong>Upload your resume (PDF/DOC, max 5MB)</strong></label><br>
+            <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+        </fieldset>
+       
+        <br><br>
+       
+        <!-- Terms and Conditions -->
+        <fieldset>
+            <legend><strong>Declaration</strong></legend>
+           
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">
+                I hereby declare that all the information provided in this form is true and accurate to the best of my knowledge.
+                I understand that any false information may lead to disqualification from the placement process.
+            </label>
+        </fieldset>
+       
+        <br><br>
+       
+        <!-- Submit Button -->
+        <center>
+            <button type="submit">Submit Registration</button>
+            <button type="reset">Reset Form</button>
+        </center>
+    </form>
+   
+    <br><br>
+    <hr>
+   
+    <center>
+        <p>© 2023 University Placement Cell. All rights reserved.</p>
+        <p>Need help? Contact placement@university.edu or call (123) 456-7890</p>
+    </center>
+
+    <!-- Simple JavaScript for Backlog Details -->
+   
+</body>
+</html> so i ahve this code and i need to css for this and then pushing to github 
